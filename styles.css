@@ -209,4 +209,40 @@ a{color:inherit}
   }
   .nav-links.open{display:flex}
   .nav-links a{padding:10px 12px; border-radius:14px; background: rgba(255,255,255,.03)}
+  /* --- Image sizing fixes --- */
 }
+  img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* If you have a hero image at the top */
+.hero img {
+  width: 100%;
+  height: 420px;          /* change to 320px if you want smaller */
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+/* For “card” / section images */
+.card img, .section img {
+  width: 100%;
+  height: 240px;          /* change to 180px for smaller */
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+/* If you have a grid of images */
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+}
+.photo-grid img {
+  width: 100%;
+  height: 200px;          /* change to 160px for smaller */
+  object-fit: cover;
+  border-radius: 14px;
+}
+
